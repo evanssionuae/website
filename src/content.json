@@ -71,7 +71,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Cybersecurity (6): Silent Push (preemptive threat intelligence), ReversingLabs (malware analysis and software supply chain security), DefectDojo (unified vulnerability management), Operlity (GRC and compliance automation), Bright Security (application and API security testing) and IN Groupe (secure identity, PKI and digital trust)."
+      "text": "Cybersecurity (6): Silent Push (preemptive threat intelligence), ReversingLabs (malware analysis and software supply chain security), DefectDojo (unified vulnerability management), Operlity (GRC and compliance automation), Bright Security (application and API security testing) and IN Groupe (secure identity, PKI and post-quantum migration)."
      },
      {
       "t": "p",
@@ -91,7 +91,8 @@
        "Trust the software you build and buy: software supply chain security.",
        "Close vulnerabilities faster: vulnerability and exposure management.",
        "Make the SOC faster and cheaper: security operations and data.",
-       "Prove compliance with regional regulations: governance, risk and compliance."
+       "Prove compliance with regional regulations: governance, risk and compliance.",
+     "Get ready for quantum computing: post-quantum cryptography and CBOM."
       ]
      }
     ]
@@ -416,7 +417,7 @@
        ],
        [
         "IN Groupe",
-        "Secure identity, PKI and digital trust for people, devices and organisations"
+        "Secure identity, PKI, CBOM and post-quantum migration for people, devices and organisations"
        ]
       ]
      }
@@ -1693,7 +1694,7 @@
    "URL": "/solutions/",
    "Page type": "Hub",
    "Title tag": "Cybersecurity & AI Security Solutions | Evanssion",
-   "Meta description": "Find cybersecurity and AI security solutions by problem: AI governance, application security, threat intelligence, compliance and more, through Evanssion.",
+   "Meta description": "Find cybersecurity and AI security solutions by problem: AI governance, application security, post-quantum cryptography, compliance and more, via Evanssion.",
    "H1": "Security solutions, organised by the problem you need to solve",
    "Schema": "CollectionPage, ItemList, BreadcrumbList",
    "Primary CTA": "Request a briefing"
@@ -1714,6 +1715,11 @@
        "Vendors"
       ],
       "rows": [
+       [
+        "Post-quantum cryptography and CBOM",
+        "Today's encryption and certificates will not survive quantum computers, and you cannot yet see where they are used",
+        "IN Groupe"
+       ],
        [
         "AI security and governance",
         "Staff, applications and agents use AI without visibility or control",
@@ -3420,6 +3426,26 @@
         "An AI SOC uses AI agents to perform security operations work such as alert triage, investigation and threat hunting, with analysts reviewing and deciding on important cases."
        ],
        [
+        "CBOM (Cryptographic Bill of Materials)",
+        "A cryptographic bill of materials is an inventory of the cryptography in use: algorithms, key sizes, certificates, protocols and where each runs. It shows which assets are quantum-vulnerable and is the starting point for post-quantum migration. CycloneDX 1.6 supports the format."
+       ],
+       [
+        "PQC (Post-Quantum Cryptography)",
+        "Post-quantum cryptography is a set of algorithms designed to resist attacks from quantum computers. NIST has standardised ML-KEM (FIPS 203) for key establishment and ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) for signatures. Organisations plan to replace RSA and ECC with them."
+       ],
+       [
+        "Harvest now, decrypt later (HNDL)",
+        "Harvest now, decrypt later is an attack where encrypted data is recorded today and stored until a quantum computer can break the encryption. It makes long-lived secrets, such as archives, identities and signed records, a planning risk well before quantum computers arrive."
+       ],
+       [
+        "Hybrid certificate",
+        "A hybrid certificate carries a classical signature and a post-quantum signature, such as RSA or ECDSA with ML-DSA. Older systems check the classical signature and ignore the other, so existing systems keep working while updated systems gain quantum protection."
+       ],
+       [
+        "Crypto agility",
+        "Crypto agility is the ability to change cryptographic algorithms, keys and certificates quickly without redesigning systems. It lets an organisation respond when an algorithm is weakened or standards change, and it is central to post-quantum migration."
+       ],
+       [
         "Value-added distributor",
         "A value-added distributor sells technology through channel partners and adds services such as technical enablement, presales, training and local support, beyond simply supplying product."
        ]
@@ -4416,9 +4442,9 @@
   "spec": {
    "URL": "/vendors/in-groupe/",
    "Page type": "Vendor page",
-   "Title tag": "IN Groupe UAE, Saudi Arabia & Bahrain | Evanssion",
-   "Meta description": "IN Groupe delivers secure identity, PKI, digital trust and PQC readiness for governments and enterprises. Via Evanssion in the UAE, KSA and Bahrain.",
-   "H1": "IN Groupe: secure identity and digital trust for governments and enterprises",
+   "Title tag": "IN Groupe: PQC, CBOM & PKI in the Gulf | Evanssion",
+   "Meta description": "IN Groupe and Nexus help enterprises build a CBOM, plan post-quantum migration and deploy hybrid PKI. Via Evanssion in the UAE, KSA and Bahrain.",
+   "H1": "IN Groupe: secure identity, PKI and quantum-safe migration",
    "Schema": "Organization (vendor), Service or Product, FAQPage, BreadcrumbList",
    "Primary CTA": "Request a briefing"
   },
@@ -4428,7 +4454,7 @@
     "blocks": [
      {
       "t": "lede",
-      "text": "IN Groupe is a global leader in secure identity, digital trust and authentication. It helps governments and organisations establish trusted identities, secure digital interactions and protect critical transactions, drawing on more than 500 years of expertise. Evanssion distributes IN Groupe in the Middle East and Africa."
+      "text": "IN Groupe is a global leader in secure identity, digital trust and authentication. Through its Nexus brand it offers a quantum-safe migration service for enterprises: discover your cryptography and build a cryptographic bill of materials (CBOM), plan the move to post-quantum cryptography (PQC), and migrate with hybrid certificates. Evanssion distributes IN Groupe in the Middle East and Africa."
      }
     ]
    },
@@ -4437,17 +4463,53 @@
     "blocks": [
      {
       "t": "p",
-      "text": "IN Groupe has a strong presence across the public and private sectors. It enables trusted ecosystems for citizens, employees and connected devices worldwide, through six areas of work."
+      "text": "IN Groupe helps governments and organisations establish trusted identities, secure digital interactions and protect critical transactions, drawing on more than 500 years of expertise. It enables trusted ecosystems for citizens, employees and connected devices worldwide, through six areas of work."
      },
      {
       "t": "ul",
       "items": [
-       "Workforce identity: employee and contractor access with digital credentials, smart cards, multi-factor authentication and passwordless sign-in.",
+       "Post-quantum readiness: assess, manage and prepare cryptographic infrastructure for the move to post-quantum cryptography.",
        "PKI and certificate management: automate the issuance, lifecycle and governance of certificates across users, devices, applications and infrastructure.",
        "Digital trust services: secure authentication, digital signing, encryption and trusted transactions.",
+       "Workforce identity: employee and contractor access with digital credentials, smart cards, multi-factor authentication and passwordless sign-in.",
        "Government and citizen identity: national ID, eID, passport and citizen identity programmes for governments worldwide.",
-       "Post-quantum readiness: assess, manage and prepare cryptographic infrastructure for the move to post-quantum cryptography.",
        "Identity for devices and IoT: trusted digital identities and certificate-based authentication for connected devices, machines and industrial systems."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Quantum-safe migration service: discover, plan, migrate",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Current public-key cryptography (RSA, ECC, ECDH and ECDSA) is expected to become vulnerable once powerful quantum computers exist, and encrypted data recorded today could be read later (harvest now, decrypt later). The Nexus service gives enterprises a defensible baseline of their cryptography before anything is migrated, then a tested path to hybrid certificates."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Discover: scan the network, hosts, applications, source code, databases, PKI and HSMs, and build a CBOM. Output is a signed CycloneDX 1.6 CBOM, as reported by the vendor.",
+       "Assess and prioritise: find quantum-vulnerable RSA and ECC keys, map regulatory exposure, and rank a migration backlog by harvest-now-decrypt-later exposure and business criticality.",
+       "Transform: upgrade Nexus Certificate Manager and deploy hybrid certificates that keep existing systems working while adding quantum protection.",
+       "Monitor: re-scan continuously, track readiness and drift, and keep evidence ready for audit."
+      ]
+     },
+     {
+      "t": "p",
+      "text": "The service is delivered in four steps: agree the scope, deploy Nexus PQC Manager and produce the first CBOM, review the ranked backlog with asset owners, then build a hybrid PKI pilot tested against relying parties chosen from the CBOM."
+     }
+    ]
+   },
+   {
+    "title": "Nexus PQC Manager and Nexus Certificate Manager",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Nexus PQC Manager: read-only discovery, a rules engine that rates every asset (PQC-ready, transitional, at risk, critical), a CBOM register, a harvest-now-decrypt-later heatmap, a ranked migration plan and executive and technical reports.",
+       "Built for regulated environments: maker-checker approvals, role and scope controls and a tamper-evident audit log.",
+       "Nexus Certificate Manager: hybrid certificate authorities and certificates, with support for NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA), and roadmap support for FIPS 206 (FN-DSA).",
+       "Certificate options: hybrid certificates carry a classical and a post-quantum signature side by side and are the recommended main track; composite and pure ML-DSA certificates follow as the standards and relying parties mature."
       ]
      }
     ]
@@ -4457,7 +4519,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Government agencies, banking and financial services, telecom operators, energy and utilities, healthcare, automotive, critical infrastructure and large enterprises."
+      "text": "Government agencies, banking and financial services, telecom operators, energy and utilities, healthcare, automotive, critical infrastructure and large enterprises. For quantum-safe migration, the first buyers are usually CISOs, PKI owners and risk teams that need a cryptographic inventory."
      }
     ]
    },
@@ -4467,11 +4529,12 @@
      {
       "t": "ul",
       "items": [
-       "Workforce identity and access management.",
+       "Build a cryptographic bill of materials (CBOM) for the whole estate.",
+       "Post-quantum cryptography readiness and migration planning.",
+       "Hybrid PKI pilots with ML-DSA for critical systems.",
        "PKI and certificate lifecycle management.",
-       "Smart cards and digital credentials.",
+       "Workforce identity and access management, smart cards and digital credentials.",
        "Citizen and national identity programmes.",
-       "Post-quantum cryptography readiness.",
        "Connected mobility and V2X security."
       ]
      }
@@ -4512,26 +4575,264 @@
      },
      {
       "t": "related",
-      "text": "Related solution pages: AI security and governance, governance, risk and compliance. Vendor directory. Region pages (UAE, Saudi Arabia, Bahrain)."
+      "text": "Related solution pages: Post-quantum cryptography and CBOM. Vendor directory. Region pages (UAE, Saudi Arabia, Bahrain)."
      },
      {
       "t": "faq",
       "items": [
        {
-        "q": "What does IN Groupe do?",
-        "a": "IN Groupe provides secure identity, digital trust and authentication, from workforce identity, PKI and digital signing to national ID programmes and device identity."
+        "q": "What is a CBOM?",
+        "a": "A cryptographic bill of materials is an inventory of the cryptography an organisation uses: algorithms, key sizes, certificates, protocols and where each runs. Nexus PQC Manager builds one by scanning the estate and exports it as CycloneDX 1.6."
        },
        {
-        "q": "Can it help us prepare for post-quantum cryptography?",
-        "a": "Yes. The vendor lists post-quantum readiness as a core capability: assessing, managing and preparing cryptographic infrastructure for the move to post-quantum cryptography."
+        "q": "What is the Nexus quantum-safe migration service?",
+        "a": "It is a Discover, Plan, Migrate service from IN Groupe. It starts with a CBOM and a ranked migration backlog, then moves to a hybrid PKI pilot using Nexus Certificate Manager."
        },
        {
-        "q": "Does it cover devices and IoT, not just people?",
-        "a": "Yes. It issues trusted digital identities and certificate-based authentication for connected devices, machines and industrial systems."
+        "q": "Why start with an inventory?",
+        "a": "You cannot migrate cryptography you cannot see. Regulators and standards bodies that have published post-quantum guidance start with a complete, current inventory of cryptographic assets."
+       },
+       {
+        "q": "Do we have to replace RSA and ECC straight away?",
+        "a": "No. Hybrid certificates carry a classical and a post-quantum signature, so existing systems keep working while updated systems gain quantum protection. The inventory shows what to migrate first."
+       },
+       {
+        "q": "Can it help with devices and IoT, not just people?",
+        "a": "Yes. IN Groupe issues trusted digital identities and certificate-based authentication for connected devices, machines and industrial systems."
        },
        {
         "q": "How do I buy IN Groupe in the region?",
         "a": "Contact Evanssion. We support enterprises directly and through registered partners."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 46,
+  "name": "Post-quantum cryptography and CBOM",
+  "spec": {
+   "URL": "/solutions/post-quantum-cryptography/",
+   "Page type": "Solution page",
+   "Title tag": "Post-Quantum Cryptography & CBOM | Evanssion",
+   "Meta description": "Build a CBOM, find quantum-vulnerable cryptography and plan your PQC migration with hybrid PKI. Delivered by IN Groupe through Evanssion in the Gulf.",
+   "H1": "Post-quantum cryptography and CBOM: discover, plan and migrate",
+   "Schema": "WebPage, Service, FAQPage, BreadcrumbList",
+   "Primary CTA": "Request a briefing"
+  },
+  "sections": [
+   {
+    "title": null,
+    "blocks": [
+     {
+      "t": "lede",
+      "text": "Post-quantum cryptography (PQC) is the move from today's public-key algorithms to ones designed to resist quantum computers. It starts with a cryptographic bill of materials (CBOM): a complete inventory of where your organisation uses cryptography, so you can see what is at risk and migrate in the right order."
+     }
+    ]
+   },
+   {
+    "title": "The quantum threat is a planning problem today",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Public-key standards such as RSA, ECC, ECDH and ECDSA are expected to become vulnerable once sufficiently powerful quantum computers exist. The risk starts earlier. Attackers can harvest encrypted traffic and data now and decrypt it later, which matters most for information that must stay secret for many years."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "PKI certificates, VPNs, identity and access systems and digital signatures all depend on public-key cryptography.",
+       "Long-term data archives are exposed to harvest now, decrypt later.",
+       "Most organisations cannot yet answer which certificates are quantum-safe, which applications support PQC, or how to test hybrid cryptography.",
+       "Migration takes years of planning across many owners, so the inventory has to come first."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "What regulators expect from a CBOM",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Published post-quantum guidance and related rules start in the same place: a complete, current inventory of cryptography. The summary below is based on the IN Groupe corporate presentation of October 2026. Check each source for its current text."
+     },
+     {
+      "t": "table",
+      "head": [
+       "Body and instrument",
+       "What it asks for",
+       "Timeline"
+      ],
+      "rows": [
+       [
+        "G7 Cyber Expert Group: PQC roadmap for the financial sector (Jan 2026)",
+        "Discovery and inventory of cryptographic assets, protocols and third-party dependencies, with metrics to track progress",
+        "Critical systems 2030 to 2032; sector 2035"
+       ],
+       [
+        "BIS Papers No 158: quantum-readiness roadmap (Jul 2025)",
+        "Automated discovery on premises and in cloud; algorithms in use; data sensitivity and how long it must stay secure",
+        "RSA deprecated 2030, disallowed 2035"
+       ],
+       [
+        "MAS Advisory MAS/TCRS/2024/01 (Feb 2024)",
+        "Inventory of cryptographic assets to identify critical assets for priority migration; vendor engagement",
+        "Quantum resilience before 2030"
+       ],
+       [
+        "HKMA Quantum Preparedness Index (Jul 2026)",
+        "Cryptographic inventory scored alongside governance, risk assessment, testing and migration readiness",
+        "Index target 10/10 by 2030"
+       ],
+       [
+        "EU DORA RTS (EU) 2024/1774, Articles 6 and 7",
+        "Register of all certificates and certificate-storing devices; cryptography updated as cryptanalysis develops",
+        "In force Jan 2025"
+       ],
+       [
+        "PCI DSS v4.0.1, requirements 4.2.1.1 and 12.3.3",
+        "Inventory of trusted keys and certificates; cipher suites and protocols with purpose and location, reviewed every 12 months",
+        "Mandatory from 31 Mar 2025"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "What good looks like",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "A CBOM covering the network, hosts, applications, source code, databases, PKI and HSMs, kept current by continuous scanning.",
+       "Every asset rated from evidence, with unknown never treated as safe.",
+       "A ranked migration backlog ordered by harvest-now-decrypt-later exposure and business criticality.",
+       "Hybrid certificates on critical systems first, so nothing existing breaks.",
+       "Crypto agility: the ability to swap algorithms as standards change.",
+       "Reports for the board and supervisors, with an audit trail behind every figure."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Vendors that deliver this through Evanssion",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Vendor",
+       "Role in this solution"
+      ],
+      "rows": [
+       [
+        "IN Groupe",
+        "Nexus PQC Manager builds the CBOM and migration plan; Nexus Certificate Manager deploys hybrid PKI; quantum-safe migration service from discovery to pilot"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "A practical path: scope, baseline, prioritise, pilot",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "The IN Groupe Nexus quantum-safe migration service follows a Discover, Plan, Migrate approach. Evanssion supports enterprises directly and through registered partners."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Scope: agree the environments, business units, HSMs and applications in scope, and confirm the deployment prerequisites.",
+       "Baseline: deploy Nexus PQC Manager, run discovery and produce the first signed CycloneDX CBOM.",
+       "Prioritise: review the ranked backlog and the business context with asset owners, then agree the migration waves.",
+       "Pilot: upgrade Nexus Certificate Manager and build a hybrid PKI pilot, tested against relying parties chosen from the CBOM."
+      ]
+     },
+     {
+      "t": "p",
+      "text": "The outcome is a defensible baseline of the cryptography estate before anything is migrated."
+     }
+    ]
+   },
+   {
+    "title": "Three types of post-quantum certificate",
+    "blocks": [
+     {
+      "t": "table",
+      "head": [
+       "Type",
+       "How it works",
+       "Role in a migration"
+      ],
+      "rows": [
+       [
+        "Hybrid certificate",
+        "A classical signature and a separate ML-DSA signature side by side; older systems read the classical one",
+        "Main track: adds quantum protection without breaking existing systems"
+       ],
+       [
+        "Composite ML-DSA certificate",
+        "Classical and ML-DSA signatures fused into one; every system must understand the combined format",
+        "Lab testing only until the IETF standard is final"
+       ],
+       [
+        "Pure ML-DSA certificate",
+        "Signed with ML-DSA only (NIST FIPS 204); every relying system needs PQC support",
+        "Closed ecosystems and the long-term target"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Questions to ask when choosing a solution",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Does discovery cover the network, hosts, code, databases, PKI and HSMs, and is it read-only?",
+       "Can the CBOM be exported in a standard format such as CycloneDX?",
+       "Is every rating traceable to evidence and a versioned policy, or is it estimated?",
+       "Does the migration plan rank assets by data lifetime and business criticality?",
+       "Can the PKI issue hybrid certificates, and which HSMs and standards are supported?",
+       "Who supports the pilot, and which relying parties will it be tested against?"
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "cta",
+      "labels": [
+       "Request a briefing",
+       "Browse all vendors"
+      ]
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is a CBOM?",
+        "a": "A cryptographic bill of materials lists the algorithms, key sizes, certificates, protocols and locations of all cryptography in use. It is the starting point for post-quantum migration and for regulators' inventory requirements."
+       },
+       {
+        "q": "What is harvest now, decrypt later?",
+        "a": "Attackers record encrypted data today and store it until quantum computers can break the encryption. Data that must stay confidential for many years is most at risk."
+       },
+       {
+        "q": "Which NIST standards are relevant?",
+        "a": "NIST has published FIPS 203 (ML-KEM) for key establishment, FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA) for signatures. FIPS 206 (FN-DSA) is in development."
+       },
+       {
+        "q": "When should we start?",
+        "a": "Now, with an inventory. Building a CBOM does not require changing any cryptography, and it shows which systems, certificates and keys to migrate first."
+       },
+       {
+        "q": "What is a hybrid certificate?",
+        "a": "A certificate that carries a classical signature and a post-quantum signature. Older systems use the classical one, while updated systems check both."
        }
       ]
      }
