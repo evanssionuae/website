@@ -4546,8 +4546,8 @@
      {
       "t": "ul",
       "items": [
-       "Reports more than 4,000 employees across 40 countries, with customers in about 130 countries (vendor figures).",
-       "Reports annual revenue of about EUR 1 billion (vendor figures).",
+       "Reports more than 4,000 employees across 40 countries, with customers in about 130 countries.",
+       "Reports annual revenue of about EUR 1 billion.",
        "Brings together three affiliated brands: Nexus for digital identity and PKI, SURYS for optical and holographic security, and SPS for secure electronic components."
       ]
      }
@@ -4655,7 +4655,7 @@
     "blocks": [
      {
       "t": "p",
-      "text": "Published post-quantum guidance and related rules start in the same place: a complete, current inventory of cryptography. The summary below is based on the IN Groupe corporate presentation of October 2026. Check each source for its current text."
+      "text": "Published post-quantum guidance and related rules start in the same place: a complete, current inventory of cryptography."
      },
      {
       "t": "table",
