@@ -67,11 +67,11 @@
     ]
    },
    {
-    "title": "Our portfolio: 9 specialist vendors",
+    "title": "Our portfolio: 10 specialist vendors",
     "blocks": [
      {
       "t": "p",
-      "text": "Cybersecurity (5): Silent Push (preemptive threat intelligence), ReversingLabs (malware analysis and software supply chain security), DefectDojo (unified vulnerability management), Operlity (GRC and compliance automation) and Bright Security (application and API security testing)."
+      "text": "Cybersecurity (6): Silent Push (preemptive threat intelligence), ReversingLabs (malware analysis and software supply chain security), DefectDojo (unified vulnerability management), Operlity (GRC and compliance automation), Bright Security (application and API security testing) and IN Groupe (secure identity, PKI and digital trust)."
      },
      {
       "t": "p",
@@ -105,7 +105,7 @@
        "Early access: we sign innovators before they are widely known in the region, so customers and partners get new capability first.",
        "Local focus: UAE, Saudi Arabia and Bahrain are our home markets, with reach across the wider Middle East and Africa.",
        "Support from the start: briefings, proof-of-concept help, partner training and deal registration.",
-       "One relationship: contracting, pricing and enablement for nine vendors through a single team."
+       "One relationship: contracting, pricing and enablement for ten vendors through a single team."
       ]
      }
     ]
@@ -170,7 +170,7 @@
        },
        {
         "q": "Which security vendors does Evanssion represent?",
-        "a": "Silent Push, ReversingLabs, DefectDojo, Operlity, Bright Security, WitnessAI, Onyx Security, Backflipt and Arambh Labs."
+        "a": "Silent Push, ReversingLabs, DefectDojo, Operlity, Bright Security, IN Groupe, WitnessAI, Onyx Security, Backflipt and Arambh Labs."
        }
       ]
      }
@@ -369,9 +369,9 @@
    "URL": "/vendors/",
    "Page type": "Hub",
    "Title tag": "Cybersecurity & AI Security Vendors | Evanssion",
-   "Meta description": "Nine specialist cybersecurity and AI security vendors available through Evanssion in the UAE, Saudi Arabia, Bahrain and across the Middle East and Africa.",
+   "Meta description": "Ten specialist cybersecurity and AI security vendors available through Evanssion in the UAE, Saudi Arabia, Bahrain and across the Middle East and Africa.",
    "H1": "Our vendors",
-   "Schema": "CollectionPage, ItemList (9 vendors), BreadcrumbList",
+   "Schema": "CollectionPage, ItemList (10 vendors), BreadcrumbList",
    "Primary CTA": "Request a briefing"
   },
   "sections": [
@@ -380,7 +380,7 @@
     "blocks": [
      {
       "t": "lede",
-      "text": "Evanssion represents nine specialist vendors in cybersecurity and AI security. Each one solves a specific problem and is backed by local presales, enablement and commercial support."
+      "text": "Evanssion represents ten specialist vendors in cybersecurity and AI security. Each one solves a specific problem and is backed by local presales, enablement and commercial support."
      }
     ]
    },
@@ -413,6 +413,10 @@
        [
         "Bright Security",
         "Application and API security testing"
+       ],
+       [
+        "IN Groupe",
+        "Secure identity, PKI and digital trust for people, devices and organisations"
        ]
       ]
      }
@@ -2559,7 +2563,7 @@
    "URL": "/partners/",
    "Page type": "Landing (partner audience)",
    "Title tag": "Partner with Evanssion | Security Reseller Programme",
-   "Meta description": "Join the Evanssion partner programme: 9 security and AI security vendors, deal registration, training and incentives for Gulf and MEA resellers.",
+   "Meta description": "Join the Evanssion partner programme: 10 security and AI security vendors, deal registration, training and incentives for Gulf and MEA resellers.",
    "H1": "Grow your security business with Evanssion",
    "Schema": "WebPage, FAQPage, BreadcrumbList",
    "Primary CTA": "Become a partner"
@@ -2570,7 +2574,7 @@
     "blocks": [
      {
       "t": "lede",
-      "text": "Evanssion gives resellers, systems integrators and managed security providers one route to nine specialist security and AI security vendors, with the training, registration and support to sell them in the Middle East and Africa."
+      "text": "Evanssion gives resellers, systems integrators and managed security providers one route to ten specialist security and AI security vendors, with the training, registration and support to sell them in the Middle East and Africa."
      },
      {
       "t": "cta",
@@ -2735,7 +2739,7 @@
        "Company name, website, country and city, year established, number of staff, number of security staff.",
        "Partner type: reseller, systems integrator, managed security provider, other.",
        "Primary contact: name, job title, work email, phone.",
-       "Vendors of interest (checkbox list of the nine).",
+       "Vendors of interest (checkbox list of the ten).",
        "Target customer sectors and countries.",
        "Current security vendors you sell.",
        "Consent to contact and to data processing. Link to privacy notice."
@@ -2913,7 +2917,7 @@
    "URL": "/regions/uae/",
    "Page type": "Region page",
    "Title tag": "Cybersecurity Distributor in the UAE | Evanssion",
-   "Meta description": "Evanssion, a Dubai-based value-added distributor of cybersecurity and AI security, serves UAE partners and enterprises with 9 specialist vendors.",
+   "Meta description": "Evanssion, a Dubai-based value-added distributor of cybersecurity and AI security, serves UAE partners and enterprises with 10 specialist vendors.",
    "H1": "Cybersecurity and AI security distribution in the UAE",
    "Schema": "WebPage, FAQPage, BreadcrumbList, Place or AreaServed (on Organization)",
    "Primary CTA": "Talk to our UAE team"
@@ -3479,7 +3483,7 @@
        [
         "Vendor webinar",
         "Partners and customers",
-        "One vendor per month, rotating through the 9"
+        "One vendor per month, rotating through the 10"
        ],
        [
         "Partner training session",
@@ -3948,7 +3952,7 @@
      },
      {
       "t": "p",
-      "text": "- [Vendors](https://www.evanssion.com/vendors/): the 9 vendors we distribute"
+      "text": "- [Vendors](https://www.evanssion.com/vendors/): the 10 vendors we distribute"
      },
      {
       "t": "p",
@@ -4400,6 +4404,135 @@
       "t": "cta",
       "labels": [
        "Apply now"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 45,
+  "name": "IN Groupe",
+  "spec": {
+   "URL": "/vendors/in-groupe/",
+   "Page type": "Vendor page",
+   "Title tag": "IN Groupe UAE, Saudi Arabia & Bahrain | Evanssion",
+   "Meta description": "IN Groupe delivers secure identity, PKI, digital trust and PQC readiness for governments and enterprises. Via Evanssion in the UAE, KSA and Bahrain.",
+   "H1": "IN Groupe: secure identity and digital trust for governments and enterprises",
+   "Schema": "Organization (vendor), Service or Product, FAQPage, BreadcrumbList",
+   "Primary CTA": "Request a briefing"
+  },
+  "sections": [
+   {
+    "title": null,
+    "blocks": [
+     {
+      "t": "lede",
+      "text": "IN Groupe is a global leader in secure identity, digital trust and authentication. It helps governments and organisations establish trusted identities, secure digital interactions and protect critical transactions, drawing on more than 500 years of expertise. Evanssion distributes IN Groupe in the Middle East and Africa."
+     }
+    ]
+   },
+   {
+    "title": "What IN Groupe does",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "IN Groupe has a strong presence across the public and private sectors. It enables trusted ecosystems for citizens, employees and connected devices worldwide, through six areas of work."
+     },
+     {
+      "t": "ul",
+      "items": [
+       "Workforce identity: employee and contractor access with digital credentials, smart cards, multi-factor authentication and passwordless sign-in.",
+       "PKI and certificate management: automate the issuance, lifecycle and governance of certificates across users, devices, applications and infrastructure.",
+       "Digital trust services: secure authentication, digital signing, encryption and trusted transactions.",
+       "Government and citizen identity: national ID, eID, passport and citizen identity programmes for governments worldwide.",
+       "Post-quantum readiness: assess, manage and prepare cryptographic infrastructure for the move to post-quantum cryptography.",
+       "Identity for devices and IoT: trusted digital identities and certificate-based authentication for connected devices, machines and industrial systems."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Who it is for",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Government agencies, banking and financial services, telecom operators, energy and utilities, healthcare, automotive, critical infrastructure and large enterprises."
+     }
+    ]
+   },
+   {
+    "title": "Where it fits: typical use cases",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Workforce identity and access management.",
+       "PKI and certificate lifecycle management.",
+       "Smart cards and digital credentials.",
+       "Citizen and national identity programmes.",
+       "Post-quantum cryptography readiness.",
+       "Connected mobility and V2X security."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Proof points",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Reports more than 4,000 employees across 40 countries, with customers in about 130 countries (vendor figures).",
+       "Reports annual revenue of about EUR 1 billion (vendor figures).",
+       "Brings together three affiliated brands: Nexus for digital identity and PKI, SURYS for optical and holographic security, and SPS for secure electronic components."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Buying IN Groupe in the UAE, Saudi Arabia and Bahrain",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Evanssion is the authorised regional distributor for IN Groupe for the MEA region. Enterprises can engage us directly or through a registered Evanssion partner. Partners get deal registration, vendor training, demo support and commercial terms through the Evanssion partner portal."
+     }
+    ]
+   },
+   {
+    "title": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "cta",
+      "labels": [
+       "Request a briefing",
+       "Become a partner",
+       "Back to all vendors"
+      ]
+     },
+     {
+      "t": "related",
+      "text": "Related solution pages: AI security and governance, governance, risk and compliance. Vendor directory. Region pages (UAE, Saudi Arabia, Bahrain)."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What does IN Groupe do?",
+        "a": "IN Groupe provides secure identity, digital trust and authentication, from workforce identity, PKI and digital signing to national ID programmes and device identity."
+       },
+       {
+        "q": "Can it help us prepare for post-quantum cryptography?",
+        "a": "Yes. The vendor lists post-quantum readiness as a core capability: assessing, managing and preparing cryptographic infrastructure for the move to post-quantum cryptography."
+       },
+       {
+        "q": "Does it cover devices and IoT, not just people?",
+        "a": "Yes. It issues trusted digital identities and certificate-based authentication for connected devices, machines and industrial systems."
+       },
+       {
+        "q": "How do I buy IN Groupe in the region?",
+        "a": "Contact Evanssion. We support enterprises directly and through registered partners."
+       }
       ]
      }
     ]
