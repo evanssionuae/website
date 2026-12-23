@@ -67,11 +67,11 @@
     ]
    },
    {
-    "title": "Our portfolio: 10 specialist vendors",
+    "title": "Our portfolio: 11 specialist vendors",
     "blocks": [
      {
       "t": "p",
-      "text": "Cybersecurity (6): Silent Push (preemptive threat intelligence), ReversingLabs (malware analysis and software supply chain security), DefectDojo (unified vulnerability management), Operlity (GRC and compliance automation), Bright Security (application and API security testing) and IN Groupe (secure identity, PKI and post-quantum migration)."
+      "text": "Cybersecurity (7): Silent Push (preemptive threat intelligence), ReversingLabs (malware analysis and software supply chain security), DefectDojo (unified vulnerability management), Operlity (GRC and compliance automation), Bright Security (application and API security testing), IN Groupe (secure identity, PKI and post-quantum migration) and Cyn.Ai (continuous agentic offensive security)."
      },
      {
       "t": "p",
@@ -106,7 +106,7 @@
        "Early access: we sign innovators before they are widely known in the region, so customers and partners get new capability first.",
        "Local focus: UAE, Saudi Arabia and Bahrain are our home markets, with reach across the wider Middle East and Africa.",
        "Support from the start: briefings, proof-of-concept help, partner training and deal registration.",
-       "One relationship: contracting, pricing and enablement for ten vendors through a single team."
+       "One relationship: contracting, pricing and enablement for eleven vendors through a single team."
       ]
      }
     ]
@@ -171,7 +171,7 @@
        },
        {
         "q": "Which security vendors does Evanssion represent?",
-        "a": "Silent Push, ReversingLabs, DefectDojo, Operlity, Bright Security, IN Groupe, WitnessAI, Onyx Security, Backflipt and Arambh Labs."
+        "a": "Silent Push, ReversingLabs, DefectDojo, Operlity, Bright Security, IN Groupe, Cyn.Ai, WitnessAI, Onyx Security, Backflipt and Arambh Labs."
        }
       ]
      }
@@ -370,9 +370,9 @@
    "URL": "/vendors/",
    "Page type": "Hub",
    "Title tag": "Cybersecurity & AI Security Vendors | Evanssion",
-   "Meta description": "Ten specialist cybersecurity and AI security vendors available through Evanssion in the UAE, Saudi Arabia, Bahrain and across the Middle East and Africa.",
+   "Meta description": "Eleven specialist cybersecurity and AI security vendors available through Evanssion in the UAE, Saudi Arabia, Bahrain and across the Middle East and Africa.",
    "H1": "Our vendors",
-   "Schema": "CollectionPage, ItemList (10 vendors), BreadcrumbList",
+   "Schema": "CollectionPage, ItemList (11 vendors), BreadcrumbList",
    "Primary CTA": "Request a briefing"
   },
   "sections": [
@@ -381,7 +381,7 @@
     "blocks": [
      {
       "t": "lede",
-      "text": "Evanssion represents ten specialist vendors in cybersecurity and AI security. Each one solves a specific problem and is backed by local presales, enablement and commercial support."
+      "text": "Evanssion represents eleven specialist vendors in cybersecurity and AI security. Each one solves a specific problem and is backed by local presales, enablement and commercial support."
      }
     ]
    },
@@ -418,6 +418,10 @@
        [
         "IN Groupe",
         "Secure identity, PKI, CBOM and post-quantum migration for people, devices and organisations"
+       ],
+       [
+        "Cyn.Ai",
+        "Continuous agentic offensive security: penetration testing, red teaming, brand protection and exposure management"
        ]
       ]
      }
@@ -1728,12 +1732,12 @@
        [
         "Application security",
         "Flaws in applications and APIs reach production",
-        "Bright Security, DefectDojo, ReversingLabs"
+        "Bright Security, DefectDojo, ReversingLabs, Cyn.Ai"
        ],
        [
         "Threat intelligence",
         "Attackers prepare infrastructure before they strike",
-        "Silent Push, ReversingLabs"
+        "Silent Push, ReversingLabs, Cyn.Ai"
        ],
        [
         "Software supply chain security",
@@ -1743,7 +1747,7 @@
        [
         "Vulnerability and exposure management",
         "Findings pile up faster than fixes",
-        "DefectDojo"
+        "DefectDojo, Cyn.Ai"
        ],
        [
         "Security operations",
@@ -1955,6 +1959,10 @@
        [
         "ReversingLabs",
         "Checks compiled builds and third-party software for malware, tampering and secrets"
+       ],
+       [
+        "Cyn.Ai",
+        "Agentic penetration testing of web applications and APIs, with validated exploits, remediation guidance and re-testing"
        ]
       ]
      }
@@ -2068,6 +2076,10 @@
        [
         "ReversingLabs",
         "File and network threat intelligence from a very large malware and goodware corpus"
+       ],
+       [
+        "Cyn.Ai",
+        "Brand protection agent that detects phishing sites, lookalike domains and exposed credentials, and supports takedown"
        ]
       ]
      }
@@ -2290,6 +2302,10 @@
        [
         "DefectDojo",
         "Consolidation, de-duplication, risk ranking and workflow for findings from 500+ tools"
+       ],
+       [
+        "Cyn.Ai",
+        "Continuous threat exposure management: attack surface, cloud exposure and vulnerability intelligence, with validated exploitability"
        ]
       ]
      }
@@ -2569,7 +2585,7 @@
    "URL": "/partners/",
    "Page type": "Landing (partner audience)",
    "Title tag": "Partner with Evanssion | Security Reseller Programme",
-   "Meta description": "Join the Evanssion partner programme: 10 security and AI security vendors, deal registration, training and incentives for Gulf and MEA resellers.",
+   "Meta description": "Join the Evanssion partner programme: 11 security and AI security vendors, deal registration, training and incentives for Gulf and MEA resellers.",
    "H1": "Grow your security business with Evanssion",
    "Schema": "WebPage, FAQPage, BreadcrumbList",
    "Primary CTA": "Become a partner"
@@ -2580,7 +2596,7 @@
     "blocks": [
      {
       "t": "lede",
-      "text": "Evanssion gives resellers, systems integrators and managed security providers one route to ten specialist security and AI security vendors, with the training, registration and support to sell them in the Middle East and Africa."
+      "text": "Evanssion gives resellers, systems integrators and managed security providers one route to eleven specialist security and AI security vendors, with the training, registration and support to sell them in the Middle East and Africa."
      },
      {
       "t": "cta",
@@ -2745,7 +2761,7 @@
        "Company name, website, country and city, year established, number of staff, number of security staff.",
        "Partner type: reseller, systems integrator, managed security provider, other.",
        "Primary contact: name, job title, work email, phone.",
-       "Vendors of interest (checkbox list of the ten).",
+       "Vendors of interest (checkbox list of the eleven).",
        "Target customer sectors and countries.",
        "Current security vendors you sell.",
        "Consent to contact and to data processing. Link to privacy notice."
@@ -2923,7 +2939,7 @@
    "URL": "/regions/uae/",
    "Page type": "Region page",
    "Title tag": "Cybersecurity Distributor in the UAE | Evanssion",
-   "Meta description": "Evanssion, a Dubai-based value-added distributor of cybersecurity and AI security, serves UAE partners and enterprises with 10 specialist vendors.",
+   "Meta description": "Evanssion, a Dubai-based value-added distributor of cybersecurity and AI security, serves UAE partners and enterprises with 11 specialist vendors.",
    "H1": "Cybersecurity and AI security distribution in the UAE",
    "Schema": "WebPage, FAQPage, BreadcrumbList, Place or AreaServed (on Organization)",
    "Primary CTA": "Talk to our UAE team"
@@ -3509,7 +3525,7 @@
        [
         "Vendor webinar",
         "Partners and customers",
-        "One vendor per month, rotating through the 10"
+        "One vendor per month, rotating through the 11"
        ],
        [
         "Partner training session",
@@ -3978,7 +3994,7 @@
      },
      {
       "t": "p",
-      "text": "- [Vendors](https://www.evanssion.com/vendors/): the 10 vendors we distribute"
+      "text": "- [Vendors](https://www.evanssion.com/vendors/): the 11 vendors we distribute"
      },
      {
       "t": "p",
@@ -4833,6 +4849,186 @@
        {
         "q": "What is a hybrid certificate?",
         "a": "A certificate that carries a classical signature and a post-quantum signature. Older systems use the classical one, while updated systems check both."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "n": 47,
+  "name": "Cyn.Ai",
+  "spec": {
+   "URL": "/vendors/cyn-ai/",
+   "Page type": "Vendor page",
+   "Title tag": "Cyn.Ai: Agentic Pen Testing & Red Teaming | Evanssion",
+   "Meta description": "Cyn.Ai delivers continuous agentic offensive security: pen testing, red teaming, brand protection and exposure management. Via Evanssion in the Gulf.",
+   "H1": "Cyn.Ai: continuous agentic offensive security",
+   "Schema": "Organization (vendor), Service or Product, FAQPage, BreadcrumbList",
+   "Primary CTA": "Request a briefing"
+  },
+  "sections": [
+   {
+    "title": null,
+    "blocks": [
+     {
+      "t": "lede",
+      "text": "Cyn.Ai is a preemptive cybersecurity platform powered by Continuous Agentic Offensive Security (CAOS). Its specialised AI agents discover security exposures, validate exploitable vulnerabilities, simulate real-world adversaries, guide remediation and re-test findings to verify that risks have been addressed. Evanssion is the regional partner for Cyn.Ai."
+     }
+    ]
+   },
+   {
+    "title": "What Cyn.Ai does",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Traditional security assessments provide a snapshot of an organisation's security posture. As applications, infrastructure, cloud environments and external assets change, new exposures can emerge between assessments."
+     },
+     {
+      "t": "p",
+      "text": "Cyn.Ai enables a continuous security process: discover exposures, validate risk, guide remediation and verify closure. Its agents combine offensive security expertise, threat intelligence and business context to help teams focus on actionable findings."
+     }
+    ]
+   },
+   {
+    "title": "Core solutions",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Brad PeTe Agentic Penetration Testing: autonomous penetration testing of web applications and APIs, including business logic vulnerabilities, exploitability validation, contextual remediation guidance and re-testing.",
+       "R3D Agentic Red Teaming: controlled adversary emulation that identifies potential attack paths, evaluates security controls and assesses an organisation's resilience against real-world cyber threats.",
+       "Brand Protection Agent: continuous detection and validation of brand impersonation, phishing websites, lookalike domains and exposed credentials, supporting disruption and takedown workflows.",
+       "Cynergy Continuous Threat Exposure Management: continuous external attack surface management, vulnerability intelligence, cloud exposure visibility, sensitive data discovery and third-party risk visibility."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Agentic swarm",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Cyn.Ai coordinates its specialised agents as an agentic swarm. Rather than running as isolated tools, agents work in parallel and share context across discovery, adversarial validation, governed intervention and verification. Each agent contributes its own expertise, such as reconnaissance, exploit validation, threat intelligence or remediation guidance, so that findings are correlated into complete attack paths and carried through to verified closure."
+     },
+     {
+      "t": "p",
+      "text": "The swarm scales testing across applications, APIs, cloud environments and external assets at the same time, and adapts its approach as evidence emerges. All activity remains within customer-approved scope and authorisation boundaries, with human oversight over material decisions."
+     }
+    ]
+   },
+   {
+    "title": "Key differentiators",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Continuous reassessment of security exposures as the organisation's environment evolves.",
+       "Specialised agents execute authorised security activities, analyse evidence and adapt the testing approach.",
+       "Agentic swarm coordination, in which specialised agents work in parallel and share context to scale testing and connect findings into validated attack paths.",
+       "Validated exploitability and business context help teams prioritise actionable risks.",
+       "Contextual remediation guidance and re-testing support verification of risk closure.",
+       "Customer-approved scope, authorisation boundaries and safety controls govern execution."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Who it is for",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Cyn.Ai is designed for CISOs, cybersecurity executives, application security teams, vulnerability management teams, offensive security teams and managed security service providers (MSSPs)."
+     },
+     {
+      "t": "p",
+      "text": "Relevant industries include banking, financial services, fintech, insurance, government, telecommunications, healthcare, energy, manufacturing and retail. System integrators and MSSPs can also incorporate Cyn.Ai capabilities into their cybersecurity service offerings."
+     }
+    ]
+   },
+   {
+    "title": "Where it fits: typical use cases",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Continuously assess business-critical web applications and APIs.",
+       "Identify exploitable vulnerabilities between traditional penetration testing engagements.",
+       "Evaluate security controls through controlled adversary emulation.",
+       "Discover unknown internet-facing assets, shadow IT and external exposures.",
+       "Detect phishing, brand impersonation and credential exposure.",
+       "Prioritise vulnerabilities based on validated exploitability and business impact.",
+       "Verify remediation effectiveness through re-testing.",
+       "Enable scalable agentic offensive security services for MSSPs."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Proof points",
+    "blocks": [
+     {
+      "t": "ul",
+      "items": [
+       "Evidence-based security findings and contextual remediation recommendations.",
+       "Offensive coverage across applications, APIs, infrastructure and cloud environments, subject to the authorised scope.",
+       "Repeatable testing to reassess exposures and verify remediation.",
+       "Controlled pilot engagements with agreed scope and success criteria."
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Buying Cyn.Ai in the UAE, Saudi Arabia and Bahrain",
+    "blocks": [
+     {
+      "t": "p",
+      "text": "Organisations interested in Cyn.Ai can contact Evanssion for product briefings, demonstrations, proof-of-value engagements and commercial discussions. Regional resellers, system integrators and MSSPs can also discuss incorporating Cyn.Ai into their cybersecurity offerings. Partners get deal registration, vendor training, demo support and commercial terms through the Evanssion partner portal."
+     }
+    ]
+   },
+   {
+    "title": "Frequently asked questions",
+    "blocks": [
+     {
+      "t": "cta",
+      "labels": [
+       "Request a briefing",
+       "Become a partner",
+       "Back to all vendors"
+      ]
+     },
+     {
+      "t": "related",
+      "text": "Related solution pages: Application security; Vulnerability and exposure management; Threat intelligence. Agentic Cyber Services. Vendor directory. Region pages (UAE, Saudi Arabia, Bahrain)."
+     },
+     {
+      "t": "faq",
+      "items": [
+       {
+        "q": "What is Continuous Agentic Offensive Security (CAOS)?",
+        "a": "CAOS is Cyn.Ai's approach to using specialised AI agents to discover, validate, prioritise and reassess security risks, helping organisations proactively reduce exposure to cyberattacks."
+       },
+       {
+        "q": "How is Cyn.Ai different from traditional penetration testing?",
+        "a": "Traditional penetration testing typically provides a point-in-time assessment. Cyn.Ai enables repeatable, continuous security testing, remediation guidance and verification as environments change."
+       },
+       {
+        "q": "How is Cyn.Ai different from a vulnerability scanner?",
+        "a": "Cyn.Ai goes beyond identifying potential vulnerabilities by attempting to validate security risks through controlled offensive activities and producing evidence of confirmed findings."
+       },
+       {
+        "q": "Can Cyn.Ai replace manual penetration testing?",
+        "a": "Cyn.Ai can automate and expand many traditional penetration testing activities while complementing human security expertise and specialised manual assessments."
+       },
+       {
+        "q": "Can MSSPs deliver managed security services using Cyn.Ai?",
+        "a": "Yes. MSSPs and cybersecurity service providers can incorporate Cyn.Ai into offerings such as continuous penetration testing, red teaming, exposure management and brand protection."
+       },
+       {
+        "q": "How can we evaluate Cyn.Ai?",
+        "a": "Contact Evanssion to arrange a demonstration or discuss a controlled proof-of-value engagement based on your organisation's security priorities."
        }
       ]
      }
