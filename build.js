@@ -158,8 +158,8 @@ const href = (to) => {
   return pre() + fileOf(p) + (q ? '?' + q : '');
 };
 /* long-lived files carry a version in the URL (?v=...), so the browser can keep them for a year and still pick up every change */
-const VER = crypto.createHash('md5').update(fs.readFileSync(path.join(SRC, 'site.css'))).update(fs.readFileSync(__filename)).update(fs.readFileSync(path.join(SRC, 'mark.png'))).update(fs.readFileSync(path.join(SRC, 'globe.js'))).digest('hex').slice(0, 8);
-const VERSIONED = new Set(['site.css', 'site.js', 'globe.js', 'mark.png']);
+const VER = crypto.createHash('md5').update(fs.readFileSync(path.join(SRC, 'site.css'))).update(fs.readFileSync(__filename)).update(fs.readFileSync(path.join(SRC, 'mark.png'))).update(fs.readFileSync(path.join(SRC, 'globe.js'))).update(fs.readFileSync(path.join(SRC, 'three.min.js'))).digest('hex').slice(0, 8);
+const VERSIONED = new Set(['site.css', 'site.js', 'globe.js', 'three.min.js', 'mark.png']);
 /* runs before first paint: marks the page as JavaScript-enabled (so the menu is laid out once) and applies a saved theme */
 const HEAD_JS = "document.documentElement.className='js';try{var t=localStorage.getItem('evanssion-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}";
 const HEAD_JS_HASH = 'sha256-' + crypto.createHash('sha256').update(HEAD_JS).digest('base64');
@@ -737,7 +737,7 @@ ${body}
 </main>
 ${footer()}
 <script src="${asset('site.js')}" defer></script>
-${p.URL === '/' ? `<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>\n<script src="${asset('globe.js')}" defer></script>` : ''}
+${p.URL === '/' ? `<script src="${asset('three.min.js')}"></script>\n<script src="${asset('globe.js')}" defer></script>` : ''}
 ${PROD ? `<!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "dcce59e116b344e89b13b99f13530ada"}'></script>
 <!-- End Cloudflare Web Analytics -->` : ''}
@@ -754,6 +754,7 @@ const minCss = (c) => process.env.NOMIN ? c : c.replace(/\/\*[\s\S]*?\*\//g, (m)
 fs.writeFileSync(path.join(DIST, 'assets/site.css'), minCss(fs.readFileSync(path.join(SRC, 'site.css'), 'utf8').replace('/*TOKENS*/', TOKENS).split('url(wordmark.png)').join(`url(${wm})`)));
 fs.copyFileSync(path.join(SRC, 'site.js'), path.join(DIST, 'assets/site.js'));
 fs.copyFileSync(path.join(SRC, 'globe.js'), path.join(DIST, 'assets/globe.js'));
+fs.copyFileSync(path.join(SRC, 'three.min.js'), path.join(DIST, 'assets/three.min.js'));
 fs.cpSync(path.join(SRC, 'img'), path.join(DIST, 'assets/img'), { recursive: true });
 for (const f of ['mark.png', 'og.png']) fs.copyFileSync(path.join(SRC, f), path.join(DIST, 'assets', f));
 /* IndexNow ownership key: src/<key>.txt (32 hex characters, containing the same key) is served at the site root */
