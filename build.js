@@ -158,8 +158,8 @@ const href = (to) => {
   return pre() + fileOf(p) + (q ? '?' + q : '');
 };
 /* long-lived files carry a version in the URL (?v=...), so the browser can keep them for a year and still pick up every change */
-const VER = crypto.createHash('md5').update(fs.readFileSync(path.join(SRC, 'site.css'))).update(fs.readFileSync(__filename)).update(fs.readFileSync(path.join(SRC, 'mark.png'))).digest('hex').slice(0, 8);
-const VERSIONED = new Set(['site.css', 'site.js', 'mark.png']);
+const VER = crypto.createHash('md5').update(fs.readFileSync(path.join(SRC, 'site.css'))).update(fs.readFileSync(__filename)).update(fs.readFileSync(path.join(SRC, 'mark.png'))).update(fs.readFileSync(path.join(SRC, 'globe.js'))).digest('hex').slice(0, 8);
+const VERSIONED = new Set(['site.css', 'site.js', 'globe.js', 'mark.png']);
 /* runs before first paint: marks the page as JavaScript-enabled (so the menu is laid out once) and applies a saved theme */
 const HEAD_JS = "document.documentElement.className='js';try{var t=localStorage.getItem('evanssion-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}";
 const HEAD_JS_HASH = 'sha256-' + crypto.createHash('sha256').update(HEAD_JS).digest('base64');
@@ -404,7 +404,7 @@ const T = {
     const why = s(/Why work with/);
     const where = s(/Where we work/);
     const what = s(/What does Evanssion do/);
-    return waStrip(p) + hero(p, { side: media('Hero visual', 'home-hero') }) +
+    return waStrip(p) + hero(p, { side: '<div id="hero-globe" class="hero-globe" role="img" aria-label="Animated globe showing global cybersecurity threat defense: a world map surrounded by a protective shield that blocks incoming cyber attacks"></div>' }) +
       sec('What does Evanssion do?', what.blocks.map((b) => renderBlock(b, { page: p })).join('')) +
       secWide('Three ways to work with us', `<div class="grid g3">${three.map((c, i) => `<a class="card" href="${href(threeHref[i])}"><h3>${esc(c.title)}</h3><p>${esc(c.text.join(' '))}</p><span class="go">${threeGo[i]} →</span></a>`).join('')}</div>`, { alt: true }) +
       secWide(s(/Our portfolio/).title, Object.entries(groups).map(([g, vs]) => `<h3 class="group">${esc(g)}</h3><div class="grid g4">${vs.map(vendorTile).join('')}</div>`).join('')) +
@@ -737,6 +737,7 @@ ${body}
 </main>
 ${footer()}
 <script src="${asset('site.js')}" defer></script>
+${p.URL === '/' ? `<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>\n<script src="${asset('globe.js')}" defer></script>` : ''}
 ${PROD ? `<!-- Cloudflare Web Analytics -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "dcce59e116b344e89b13b99f13530ada"}'></script>
 <!-- End Cloudflare Web Analytics -->` : ''}
@@ -752,6 +753,7 @@ const wm = 'data:image/png;base64,' + fs.readFileSync(path.join(SRC, 'wordmark.p
 const minCss = (c) => process.env.NOMIN ? c : c.replace(/\/\*[\s\S]*?\*\//g, (m) => (m === '/*TOKENS*/' ? m : '')).replace(/\s+/g, ' ').replace(/ ?([{};,]) ?/g, '$1').replace(/;}/g, '}').trim();
 fs.writeFileSync(path.join(DIST, 'assets/site.css'), minCss(fs.readFileSync(path.join(SRC, 'site.css'), 'utf8').replace('/*TOKENS*/', TOKENS).split('url(wordmark.png)').join(`url(${wm})`)));
 fs.copyFileSync(path.join(SRC, 'site.js'), path.join(DIST, 'assets/site.js'));
+fs.copyFileSync(path.join(SRC, 'globe.js'), path.join(DIST, 'assets/globe.js'));
 fs.cpSync(path.join(SRC, 'img'), path.join(DIST, 'assets/img'), { recursive: true });
 for (const f of ['mark.png', 'og.png']) fs.copyFileSync(path.join(SRC, f), path.join(DIST, 'assets', f));
 /* IndexNow ownership key: src/<key>.txt (32 hex characters, containing the same key) is served at the site root */
